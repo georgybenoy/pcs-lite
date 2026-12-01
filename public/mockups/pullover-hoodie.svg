@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="960" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="hoodie-shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="15%" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="hood-depth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <!-- Hoodie Main Body & Long Sleeves -->
+  <path d="M294 218 L210 248 L112 430 L88 686 L154 696 L200 478 L216 408 L216 838 L584 838 L584 408 L600 478 L646 696 L712 686 L688 430 L590 248 L506 218 Z" fill="#FFFFFF"/>
+  <path d="M294 218 L210 248 L112 430 L88 686 L154 696 L200 478 L216 408 L216 838 L584 838 L584 408 L600 478 L646 696 L712 686 L688 430 L590 248 L506 218 Z" fill="url(#hoodie-shade)"/>
+  <!-- Hood Silhouette -->
+  <path d="M294 218 C276 150, 314 82, 400 82 C486 82, 524 150, 506 218 C472 248, 434 260, 400 260 C366 260, 328 248, 294 218 Z" fill="#FFFFFF"/>
+  <path d="M320 210 C310 156, 340 108, 400 108 C460 108, 490 156, 480 210 C452 234, 424 244, 400 244 C376 244, 348 234, 320 210 Z" fill="url(#hood-depth)"/>
+  <path d="M400 82 L400 108" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+  <!-- Drawstrings -->
+  <path d="M372 242 C368 294, 366 334, 368 370" stroke="#000000" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+  <path d="M428 242 C432 294, 434 334, 432 370" stroke="#000000" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="372" cy="242" r="4" fill="#000000" fill-opacity="0.35"/>
+  <circle cx="428" cy="242" r="4" fill="#000000" fill-opacity="0.35"/>
+  <!-- Kangaroo Pocket -->
+  <path d="M294 584 L506 584 L538 696 L538 778 L262 778 L262 696 Z" fill="#000000" fill-opacity="0.03" stroke="#000000" stroke-opacity="0.20" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Ribbed Cuffs & Waistband -->
+  <path d="M90 658 L160 668 L154 696 L88 686 Z" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.18" stroke-width="1.8"/>
+  <path d="M710 658 L640 668 L646 696 L712 686 Z" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.18" stroke-width="1.8"/>
+  <rect x="216" y="786" width="368" height="52" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.20" stroke-width="2"/>
+  <!-- Armhole Seams -->
+  <path d="M210 248 L216 408" stroke="#000000" stroke-opacity="0.15" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M590 248 L584 408" stroke="#000000" stroke-opacity="0.15" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Outer Contour -->
+  <path d="M294 218 C276 150, 314 82, 400 82 C486 82, 524 150, 506 218 L590 248 L688 430 L712 686 L646 696 L600 478 L584 408 L584 838 L216 838 L216 408 L200 478 L154 696 L88 686 L112 430 L210 248 Z" stroke="#000000" stroke-opacity="0.24" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

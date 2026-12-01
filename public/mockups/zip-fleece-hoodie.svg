@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="960" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="zip-shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="16%" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="84%" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="zip-hood-depth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <!-- Body & Sleeves -->
+  <path d="M294 218 L210 248 L112 430 L88 686 L154 696 L200 478 L216 408 L216 838 L584 838 L584 408 L600 478 L646 696 L712 686 L688 430 L590 248 L506 218 Z" fill="#FFFFFF"/>
+  <path d="M294 218 L210 248 L112 430 L88 686 L154 696 L200 478 L216 408 L216 838 L584 838 L584 408 L600 478 L646 696 L712 686 L688 430 L590 248 L506 218 Z" fill="url(#zip-shade)"/>
+  <!-- Hood -->
+  <path d="M294 218 C276 150, 314 82, 400 82 C486 82, 524 150, 506 218 C472 248, 434 260, 400 260 C366 260, 328 248, 294 218 Z" fill="#FFFFFF"/>
+  <path d="M324 212 C314 158, 344 108, 400 108 C456 108, 486 158, 476 212 C450 236, 424 246, 400 246 C376 246, 350 236, 324 212 Z" fill="url(#zip-hood-depth)"/>
+  <!-- Full Center Zipper Placket -->
+  <line x1="400" y1="246" x2="400" y2="838" stroke="#000000" stroke-opacity="0.32" stroke-width="5"/>
+  <line x1="391" y1="246" x2="391" y2="838" stroke="#000000" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="409" y1="246" x2="409" y2="838" stroke="#000000" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="394" y="256" width="12" height="22" rx="3" fill="#000000" fill-opacity="0.35"/>
+  <!-- Split Pockets -->
+  <path d="M262 606 L378 606 L378 784 L262 784 L262 690 Z" fill="#000000" fill-opacity="0.03" stroke="#000000" stroke-opacity="0.20" stroke-width="2"/>
+  <path d="M538 606 L422 606 L422 784 L538 784 L538 690 Z" fill="#000000" fill-opacity="0.03" stroke="#000000" stroke-opacity="0.20" stroke-width="2"/>
+  <!-- Ribbed Cuffs & Hem -->
+  <path d="M90 658 L160 668 L154 696 L88 686 Z" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.18" stroke-width="1.8"/>
+  <path d="M710 658 L640 668 L646 696 L712 686 Z" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.18" stroke-width="1.8"/>
+  <rect x="216" y="786" width="368" height="52" fill="#000000" fill-opacity="0.06" stroke="#000000" stroke-opacity="0.20" stroke-width="2"/>
+  <!-- Outer Contour -->
+  <path d="M294 218 C276 150, 314 82, 400 82 C486 82, 524 150, 506 218 L590 248 L688 430 L712 686 L646 696 L600 478 L584 408 L584 838 L216 838 L216 408 L200 478 L154 696 L88 686 L112 430 L210 248 Z" stroke="#000000" stroke-opacity="0.24" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

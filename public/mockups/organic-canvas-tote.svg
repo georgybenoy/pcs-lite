@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="960" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="tote-shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.07"/>
+      <stop offset="12%" stop-color="#000000" stop-opacity="0.01"/>
+      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#000000" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="tote-vertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <!-- Shoulder Straps -->
+  <path d="M294 342 L294 176 C294 114, 340 84, 400 84 C460 84, 506 114, 506 176 L506 342" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+  <path d="M294 342 L294 176 C294 114, 340 84, 400 84 C460 84, 506 114, 506 176 L506 342" stroke="#000000" stroke-opacity="0.22" stroke-width="34" stroke-linecap="round"/>
+  <path d="M294 342 L294 176 C294 114, 340 84, 400 84 C460 84, 506 114, 506 176 L506 342" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/>
+  <path d="M294 342 L294 176 C294 114, 340 84, 400 84 C460 84, 506 114, 506 176 L506 342" stroke="#000000" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Tote Body -->
+  <path d="M190 342 L610 342 L592 848 L208 848 Z" fill="#FFFFFF"/>
+  <path d="M190 342 L610 342 L592 848 L208 848 Z" fill="url(#tote-shade)"/>
+  <path d="M190 342 L610 342 L592 848 L208 848 Z" fill="url(#tote-vertical)"/>
+  <!-- Top Reinforced Hem & Strap Anchor Stitching -->
+  <line x1="192" y1="376" x2="608" y2="376" stroke="#000000" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="278" y="344" width="32" height="32" stroke="#000000" stroke-opacity="0.20" stroke-width="1.8"/>
+  <rect x="490" y="344" width="32" height="32" stroke="#000000" stroke-opacity="0.20" stroke-width="1.8"/>
+  <!-- Bottom Corner Gusset Fold -->
+  <path d="M208 848 L244 806 L556 806 L592 848" stroke="#000000" stroke-opacity="0.12" stroke-width="2"/>
+  <!-- Outer Contour -->
+  <path d="M190 342 L610 342 L592 848 L208 848 Z" stroke="#000000" stroke-opacity="0.24" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

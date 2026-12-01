@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="960" viewBox="0 0 800 960" fill="none">
+  <defs>
+    <linearGradient id="studio-tote-shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.08"/>
+      <stop offset="10%" stop-color="#000000" stop-opacity="0.01"/>
+      <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="90%" stop-color="#000000" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <!-- Double Webbed Handles -->
+  <path d="M286 370 L286 218 C286 154, 336 122, 400 122 C464 122, 514 154, 514 218 L514 370" stroke="#000000" stroke-opacity="0.24" stroke-width="38" stroke-linecap="round"/>
+  <path d="M286 370 L286 218 C286 154, 336 122, 400 122 C464 122, 514 154, 514 218 L514 370" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+  <!-- Wide Gusseted Carryall Body -->
+  <path d="M150 370 L650 370 L632 820 L586 854 L214 854 L168 820 Z" fill="#FFFFFF"/>
+  <path d="M150 370 L650 370 L632 820 L586 854 L214 854 L168 820 Z" fill="url(#studio-tote-shade)"/>
+  <!-- Side Gusset Panels -->
+  <path d="M150 370 L188 408 L188 814 L168 820 Z" fill="#000000" fill-opacity="0.05" stroke="#000000" stroke-opacity="0.14" stroke-width="1.5"/>
+  <path d="M650 370 L612 408 L612 814 L632 820 Z" fill="#000000" fill-opacity="0.05" stroke="#000000" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Top Band & Handle Straps -->
+  <line x1="150" y1="406" x2="650" y2="406" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="270" y="370" width="32" height="44" fill="#000000" fill-opacity="0.03" stroke="#000000" stroke-opacity="0.20" stroke-width="1.8"/>
+  <rect x="498" y="370" width="32" height="44" fill="#000000" fill-opacity="0.03" stroke="#000000" stroke-opacity="0.20" stroke-width="1.8"/>
+  <!-- Bottom Boxed Gusset -->
+  <path d="M188 814 L612 814 L586 854 L214 854 Z" fill="#000000" fill-opacity="0.05" stroke="#000000" stroke-opacity="0.18" stroke-width="1.8"/>
+  <!-- Outer Contour -->
+  <path d="M150 370 L650 370 L632 820 L586 854 L214 854 L168 820 Z" stroke="#000000" stroke-opacity="0.24" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
